@@ -272,6 +272,9 @@ instance (Ord k, Semigroup a) => IsList.IsList (MonoidalMap k a) where
 #endif
 
 instance Ord k => Witherable.Witherable (MonoidalMap k)
+instance Ord k => Witherable.FilterableWithIndex k (MonoidalMap k)
+instance Ord k => Witherable.WitherableWithIndex k (MonoidalMap k)
+
 
 -- | /O(1)/. A map with a single element.
 singleton :: k -> a -> MonoidalMap k a
