@@ -2,31 +2,31 @@
 
 # 0.6.9.0
 
-* [Add `FilterableWithIndex` and `WitherableWithIndex` instances](https://github.com/bgamari/monoidal-containers/pull/115)
+  * [Add `FilterableWithIndex` and `WitherableWithIndex` instances](https://github.com/bgamari/monoidal-containers/pull/115)
 
 # 0.6.8.0
 
-* [Support aeson 2.3](https://github.com/bgamari/monoidal-containers/pull/114)
-* [Support semialign-1.4](https://github.com/bgamari/monoidal-containers/pull/112)
+  * [Support aeson 2.3](https://github.com/bgamari/monoidal-containers/pull/114)
+  * [Support semialign-1.4](https://github.com/bgamari/monoidal-containers/pull/112)
 
 # 0.6.7.0
 
-* [Support ghc 9.14](https://github.com/bgamari/monoidal-containers/pull/111)
+  * [Support ghc 9.14](https://github.com/bgamari/monoidal-containers/pull/111)
 
 # 0.6.6.0
 
-* [Support ghc 9.12](https://github.com/bgamari/monoidal-containers/pull/108)
-* [Allow hashable 1.5](https://github.com/bgamari/monoidal-containers/pull/107]
+  * [Support ghc 9.12](https://github.com/bgamari/monoidal-containers/pull/108)
+  * [Allow hashable 1.5](https://github.com/bgamari/monoidal-containers/pull/107]
 
 # 0.6.5.0
 
-* [Support for GHC 9.10](https://github.com/bgamari/monoidal-containers/pull/105)
+  * [Support for GHC 9.10](https://github.com/bgamari/monoidal-containers/pull/105)
 
 # 0.6.4.0
 
-* [Bump upper bound of `these`](https://github.com/bgamari/monoidal-containers/pull/95)
-* [Bump upper bound of `semialign`](https://github.com/bgamari/monoidal-containers/pull/96)
-* [Build with GHC 9.6](https://github.com/bgamari/monoidal-containers/pull/97)
+  * [Bump upper bound of `these`](https://github.com/bgamari/monoidal-containers/pull/95)
+  * [Bump upper bound of `semialign`](https://github.com/bgamari/monoidal-containers/pull/96)
+  * [Build with GHC 9.6](https://github.com/bgamari/monoidal-containers/pull/97)
 
 # 0.6.3.0
 
