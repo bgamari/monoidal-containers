@@ -1,5 +1,11 @@
 # Monoidal containers
 
+
+
+  * Add instances of `FilterableWithIndex` and `WitherableWithIndex`
+    from the `witherable` package.
+
+
 # 0.6.8.0
 
 * [Support aeson 2.3](https://github.com/bgamari/monoidal-containers/pull/114)

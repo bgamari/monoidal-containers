@@ -164,6 +164,9 @@ instance (Eq k, Hashable k, Semigroup a) => Exts.IsList (MonoidalHashMap k a) wh
 #endif
 
 instance (Eq k, Hashable k) => Witherable.Witherable (MonoidalHashMap k)
+instance (Eq k, Hashable k) => Witherable.FilterableWithIndex k (MonoidalHashMap k)
+instance (Eq k, Hashable k) => Witherable.WitherableWithIndex k (MonoidalHashMap k)
+
 
 -- | /O(1)/. A map with a single element.
 singleton :: (Eq k, Hashable k) => k -> a -> MonoidalHashMap k a

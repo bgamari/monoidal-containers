@@ -252,6 +252,8 @@ instance Semigroup a => IsList.IsList (MonoidalIntMap a) where
 #endif
 
 instance Witherable.Witherable MonoidalIntMap
+instance Witherable.FilterableWithIndex Int MonoidalIntMap
+instance Witherable.WitherableWithIndex Int MonoidalIntMap
 
 -- | /O(1)/. A map with a single element.
 singleton :: Int -> a -> MonoidalIntMap a
