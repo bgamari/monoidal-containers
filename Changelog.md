@@ -1,10 +1,8 @@
 # Monoidal containers
 
+# 0.6.9.0
 
-
-  * Add instances of `FilterableWithIndex` and `WitherableWithIndex`
-    from the `witherable` package.
-
+* [Add `FilterableWithIndex` and `WitherableWithIndex` instances](https://github.com/bgamari/monoidal-containers/pull/115)
 
 # 0.6.8.0
 
